@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind Templates</title>
+      <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+        <nav class="bg-white shadow p-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold">My Website</h1>
+            <ul class="flex gap-6">
+                <li><a class="hover:text-blue-600 cursor-pointer">Home</a></li>
+                <li><a class="hover:text-blue-600 cursor-pointer">About</a></li>
+                <li><a class="hover:text-blue-600 cursor-pointer">Contact</a></li>
+            </ul>
+        </nav>
+        
+        <!-- Hero section -->
+        
+        <section class="text-center py-20 bg-gradient-to-r from-blue-500 to-purple-500 text-white">
+            <h2 class="text-4xl font-bold mb-4"> Welcome To My Template</h2>
+            <p class="text-lg mb-4">This is a Simple Starter Template Built with Tailwind CSS</p>
+            <button class="px-6 py-3 bg-white text-blue-600 font-semibold rounded-xl shadow hover:bg-gray-100">Get Started</button>
+        </section>
+
+        <!-- Card Section -->
+
+        <section class="max-w-7xl mx-auto py-16  grid grid-cols-1 md:grid-cols-3 gap-8">
+            <h1 class="text-3xl text-center text-blue-600 font-bold mb-8 md:col-span-3">Card Collections</h1>
+            <div class="bg-white p-6 rounded-2xl shadow">
+                <h3 class="text-xl font-bold mb-2">Card Title</h3>
+                <p class="text-gray-600 mb-4">Short description of the card content.</p>
+                <button class="px-6 py-3 bg-blue-600 text-white rounded-xl hover:bg-green-600 transition duration-300">Learn More</button>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow">
+                <h3 class="text-xl font-bold mb-2">Card Title</h3>
+                <p class="text-gray-600 mb-4">Short description of the card content.</p>
+                <button class="px-6 py-3 bg-blue-600 text-white rounded-xl hover:bg-green-600 transition duration-300">Learn More</button>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow">
+                <h3 class="text-xl font-bold mb-2">Card Title</h3>
+                <p class="text-gray-600 mb-4">Short description of the card content.</p>
+                <button class="px-6 py-3 bg-blue-600 text-white rounded-xl hover:bg-green-600 transition duration-300">Learn More</button>
+            </div>
+        </section>
+
+        <!-- Our Features Section -->
+
+        <section class="max-w-6xl mx-auto py-16 text-center">
+            <h2 class="text-3xl font-bold mb-10">Our Features</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-6 bg-white rounded-2xl shadow">
+                    <div class="text-4xl mb-4">⚡</div>
+                    <h3 class="font-semibold text-xl mb-4">Our Features</h3>
+                    <p class="text-gray-600">Experience the best of our features with our user-friendly interface.</p>
+                </div>
+                <div class="p-6 bg-white rounded-2xl shadow">
+                    <div class="text-4xl mb-4">🔒</div>
+                    <h3 class="font-semibold text-xl mb-2">Secure</h3>
+                    <p class="text-gray-600">We ensure your data stays safe and protected.</p>
+                </div>
+                <div class="p-6 bg-white rounded-2xl shadow">
+                    <div class="text-4xl mb-4">🎨</div>
+                    <h3 class="font-semibold text-xl mb-2">Beautiful UI</h3>
+                    <p class="text-gray-600">Clean interface designed with TailwindCSS.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->    
+
+        <section class="max-w-4xl mx-auto py-16">
+            <h2 class="text-3xl font-bold text-center mb-10">FAQ</h2>
+            <div class="space-y-6">
+                <div class="p-6 bg-white shadow rounded-xl">
+                <h3 class="font-semibold text-xl">What is this?</h3>
+                <p class="text-gray-600 mt-2">It is a TailwindCSS template section.</p>
+                </div>
+
+                <div class="p-6 bg-white shadow rounded-xl">
+                <h3 class="font-semibold text-xl">How do I use it?</h3>
+                <p class="text-gray-600 mt-2">Just copy & paste under your existing section.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-4xl mx-auto py-16">
+        <h2 class="text-3xl font-bold text-center mb-10">Contact Us</h2>
+
+        <form class="bg-white rounded-xl shadow p-8 space-y-4">
+            <input class="w-full p-3 border rounded-xl" type="text" placeholder="Your Name">
+            <input class="w-full p-3 border rounded-xl" type="email" placeholder="Your Email">
+            <textarea class="w-full p-3 border rounded-xl" rows="4" placeholder="Your Message"></textarea>
+            <button class="px-6 py-3 bg-blue-600 text-white rounded-xl hover:bg-blue-700">Send</button>
+        </form>
+        </section>
+
+        <!-- Footer -->
+
+        <footer class="bg-gray-600 text-center py-6 text-gray-300 mt-16">© 2024 My Website. All rights reserved.</footer>
+</body>
+</html>
