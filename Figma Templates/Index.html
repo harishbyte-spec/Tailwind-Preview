@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+      <script src="https://cdn.tailwindcss.com"></script>
+      <script>
+    tailwind.config = {
+    theme: {
+        extend: {
+            colors: {
+                primary: '#4CAF4F',
+                primaryDark: '#388E3C',
+                lightBg: '#F5F7FA',
+                }
+            }
+        }
+    }
+</script>
+</head>
+<body class="bg-lightBg text-gray-600 font-sans">
+    <div class="min-h-screen flex flex-col">
+        <header class="bg-white shadow-sm">
+            <div class="max-w-6xl mx-auto px-4 py-5 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <div class="h-8 w-8 rounded bg-primary flex items-center justify-center text-white text-sm font-bold">HS</div>
+                    <span class="text-xl font-semibold">Harish Sridhar</span>
+                </div>
+
+                <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+                    <a href="#" class="text-gray-600 hover:text-primaryDark">Home</a>
+                    <a href="#" class="text-gray-600 hover:text-primaryDark">About</a>
+                    <a href="#" class="text-gray-600 hover:text-primaryDark">Projects</a>
+                    <a href="#" class="text-gray-600 hover:text-primaryDark">Contact</a>
+                </nav>
+
+                <button class="hidden md:inline-flex items-center gap-1 px-5 py-2 rounded bg-primary text-white font-medium hover:bg-primaryDark transition duration-300">Register</button>
+
+
+                 <!-- MOBILE MENU ICON -->
+                <button id="menubtn" class="md:hidden flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </header>
+         <div id="mobile-menu" class="md:hidden hidden absolute top-16 w-full bg-lightBg border-t border-gray-200">
+                    <nav class="flex flex-col items-center px-4 py-5 gap-4 text-gray-600 text-sm">
+                        <a href="#" class="text-gray-600 hover:text-primaryDark">Home</a>
+                        <a href="#" class="text-gray-600 hover:text-primaryDark">About</a>
+                        <a href="#" class="text-gray-600 hover:text-primaryDark">Projects</a>
+                        <a href="#" class="text-gray-600 hover:text-primaryDark">Contact</a>
+                    </nav>
+         </div>
+
+
+         <!-- Hero Section -->
+         
+         <section class="max-w-6xl mx-auto px-4 py-12 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+            <div class="space-y-6">
+                <h1 class="text-3xl md:text-4xl lg:text-5xl font-semibold leading-tight">Lessons And insights
+                <span class="text-primary block md:inline">from 8 years </span>
+                </h1>
+                <p class="text-gray-600 text-sm md:text-base max-w-md">
+                    We help you build your brand and improve your online presence. We are a team of experienced designers and developers who are passionate about creating beautiful and functional websites.
+                </p>
+                <button class="px-6 py-3 bg-primary rounded text-white font-medium hover:bg-primaryDark transition duration-300">Get Started</button>
+                    <div class="flex items-center gap-2 pt-4">
+                    <span class="h-2.5 w-5 rounded-full bg-primary"></span>
+                    <span class="h-2.5 w-2.5 rounded-full bg-gray-300"></span>
+                    <span class="h-2.5 w-2.5 rounded-full bg-gray-300"></span>
+                    </div>
+            </div>
+               <div class="flex justify-center md:justify-end">
+                    <div class="w-full max-w-sm bg-white rounded-xl shadow p-4 md:p-10 flex flex-col items-center gap-3">
+
+                        <!-- Replace the src with your SVG or PNG -->
+                        <img src="./Illustration.png" 
+                            alt="Illustration" 
+                            class="w-full h-auto object-contain rounded">
+                    </div>           
+               </div>
+         </section>
+
+
+         <!-- Our Clients -->
+
+         <section class="bg-white py-10 border-t border-gray-200">
+            <div class="max-w-6xl mx-auto px-4 text-center">
+                <h2 class="text-xl font-semibold">Our Clients</h2>
+                <p class="text-sm font-medium text-gray-600 mt-1">We have worked with some of the best clients in the industry. Here are some of our satisfied customers.</p>
+                
+            </div>
+         </section>
+
+    </div>
+
+    <script>
+        const mobileMenu= document.getElementById('mobile-menu')
+        const menuBtn= document.getElementById('menubtn')
+        menuBtn.addEventListener('click', ()=>{
+            mobileMenu.classList.toggle('hidden')
+        })
+    </script>
+</body>
+</html>
